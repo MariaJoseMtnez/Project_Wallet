@@ -1,4 +1,4 @@
-Wallet — Gestor de Gastos y Presupuestos
+## Wallet — Gestor de Gastos y Presupuestos
 
 Aplicación web frontend desarrollada con **JavaScript moderno (ES6+)** y **Vite** para el control personal de ingresos, gastos y balance financiero, siguiendo una arquitectura modular por capas.
 
