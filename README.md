@@ -1,10 +1,10 @@
-# 💶 DAW Wallet — Gestor de Gastos y Presupuestos
+Wallet — Gestor de Gastos y Presupuestos
 
 Aplicación web frontend desarrollada con **JavaScript moderno (ES6+)** y **Vite** para el control personal de ingresos, gastos y balance financiero, siguiendo una arquitectura modular por capas.
 
 ---
 
-## ✨ Funcionalidades actuales
+##  Funcionalidades actuales
 
 - **Alta y eliminación de movimientos:** Registro de ingresos y gastos con validación de formulario (concepto, importe positivo, tipo y categoría).
 - **Resumen financiero en tiempo real:** Cálculo automático de ingresos totales, gastos totales y balance neto.
@@ -13,7 +13,7 @@ Aplicación web frontend desarrollada con **JavaScript moderno (ES6+)** y **Vite
 
 ---
 
-## 🛠️ Tecnologías y conceptos aplicados
+## Tecnologías y conceptos aplicados
 
 - **HTML5 & CSS3:** Diseño *responsive* con CSS Grid y Flexbox.
 - **JavaScript (ES6+):**
