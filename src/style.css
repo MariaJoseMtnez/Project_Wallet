@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background:#748BA7;
+  color: #000000;
+  margin: 0 auto;
+  padding: 20px 16px;
+}
+
+h1{
+  color: white;
+}
+
+#app {
+   max-width: 960px;
+  margin: 0 auto;
+}
+
+.cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.divisa-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  padding: 8px 12px;
+  border-radius: 5px;
+
+}
+
+.resumen {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.tarjeta-resumen {
+  background: #fff;
+  padding: 16px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.tarjeta-resumen span {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.tarjeta-resumen strong {
+  font-size: 1.4rem;
+}
+
+.positivo { color: #16a34a; }
+.negativo { color: #dc2626; }
+
+form {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.3fr auto;
+  gap: 8px;
+  background: #fff;
+  padding: 14px;
+  border-radius: 5px;
+
+}
+
+input, select, button {
+  padding: 5px;
+  border: 1px solid #143153;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+button {
+  background: #051C38;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 400;
+}
+
+button:hover {
+  background: #4B688B;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 0.9rem;
+  min-height: 20px;
+  margin: 6px 0 12px;
+}
+
+.filtros {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filtros button {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.filtros button.activo {
+  background: #000000;
+  color: #fff;
+}
+
+.contenido-principal {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 16px;
+}
+
+.panel-lista, .panel-grafico {
+  background: #fff;
+  padding: 18px;
+  border-radius: 5px;
+
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  border-left: 4px solid #94a3b8;
+}
+
+li.ingreso { border-left-color: #7AB85C; }
+li.gasto { border-left-color: #dc2626; }
+
+.btn-borrar {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 5px 10px;
+  font-size: 0.85rem;
+}
+
+.btn-borrar:hover {
+  background: #fecaca;
+}
+
+@media (max-width: 720px) {
+  form, .contenido-principal, .resumen {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAW Wallet — Gestor de Gastos</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="cabecera">
+      <h1>Wallet</h1>
+      <div class="divisa-box">
+        <label for="selector-divisa">Divisa:</label>
+        <select id="selector-divisa">
+          <option value="EUR" selected>EUR (€)</option>
+          <option value="USD">USD ($)</option>
+          <option value="GBP">GBP (£)</option>
+        </select>
+      </div>
+    </header>
+
+    <!-- Panel de resumen -->
+    <section class="resumen">
+      <div class="tarjeta-resumen">
+        <span>Ingresos</span>
+        <strong id="total-ingresos" class="positivo">0.00 €</strong>
+      </div>
+      <div class="tarjeta-resumen">
+        <span>Gastos</span>
+        <strong id="total-gastos" class="negativo">0.00 €</strong>
+      </div>
+      <div class="tarjeta-resumen">
+        <span>Balance</span>
+        <strong id="balance-total">0.00 €</strong>
+      </div>
+    </section>
+
+    <!-- Formulario de nuevo movimiento -->
+    <form id="form-movimiento" novalidate>
+      <input type="text" id="concepto" placeholder="Concepto (ej. Compra, nómina)" />
+      <input type="number" id="importe" step="0.01" placeholder="Importe" />
+      <select id="tipo">
+        <option value="gasto" selected>Gasto</option>
+        <option value="ingreso">Ingreso</option>
+      </select>
+      <select id="categoria">
+        <option value="">- Categoría -</option>
+        <option value="Alimentación">Alimentación</option>
+        <option value="Ocio">Ocio</option>
+        <option value="Transporte">Transporte</option>
+        <option value="Hogar">Hogar</option>
+        <option value="Salario">Salario</option>
+        <option value="Otros">Otros</option>
+      </select>
+      <button type="submit">Añadir</button>
+    </form>
+    <p id="mensaje-error" class="error"></p>
+
+    <!-- Controles de filtrado -->
+    <div id="filtros-tipo" class="filtros">
+      <button type="button" class="activo" data-tipo="todos">Todos</button>
+      <button type="button" data-tipo="ingreso">Ingresos</button>
+      <button type="button" data-tipo="gasto">Gastos</button>
+    </div>
+
+    <!-- Zona principal: listado + gráfico -->
+    <main class="contenido-principal">
+      <section class="panel-lista">
+        <h2>Movimientos</h2>
+        <ul id="lista-movimientos"></ul>
+      </section>
+
+      <section class="panel-grafico">
+        <h2>Gastos por categoría</h2>
+        <canvas id="grafico-categorias"></canvas>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
